@@ -1,0 +1,13 @@
+var _w = display_get_gui_width();
+var _h = display_get_gui_height();
+
+// Configura a cor preta e a transparência atual
+draw_set_color(c_black);
+draw_set_alpha(alpha);
+
+// Desenha o retângulo na tela toda
+draw_rectangle(0, 0, _w, _h, false);
+
+// RESET OBRIGATÓRIO (Senão o resto do jogo fica transparente/preto)
+draw_set_alpha(1);
+draw_set_color(c_white);
